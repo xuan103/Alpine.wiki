@@ -12,7 +12,9 @@ Welcome to the Alpine_Linux wiki!
 
 *   [方法及步驟](#method)
     *   [下載 Alpine](#download)
+
     *   [安裝 Alpine](#install)
+
     *   [使用 Alpine](#use)
 
 *   [參考文件](#references)
@@ -36,11 +38,13 @@ Alpine Linux 是基於 musl libc 和 busybox 的面向安全的輕量級Linux發
 
 <h3 id="install">安裝 Alpine</h3>
 
-1. Alpine 開機後，預設的登入帳號為 `root` ，並且沒有密碼。
+1. 登入帳號
+* Alpine 開機後，預設的登入帳號為 `root` ，並且沒有密碼。
 
 ![login](https://github.com/xuan103/alpine_install/blob/master/01-login.png)
 
-2. 使用 Alpine 預設命令來安裝系統。
+2. 安裝系統
+* 使用 Alpine 預設命令來安裝系統。
 
 ![setup](https://github.com/xuan103/alpine_install/blob/master/02-setup.png)
 
