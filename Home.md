@@ -12,6 +12,7 @@ Welcome to the Alpine_Linux wiki!
 
 *   [方法及步驟](#method)
     *   [下載 Alpine](#download)
+    *   [安裝 Alpine](#install)
         *   [1. 登入帳號](#login)
         *   [2. 安裝系統](#setup)
         *   [3. 設定鍵盤](#keyboard)
@@ -24,7 +25,7 @@ Welcome to the Alpine_Linux wiki!
         *   [10. 安裝 alpine 到硬碟中](#disk)
         *   [11. 重新開機](#reboot)
 
-    *   [安裝 Alpine](#install)
+    *   [使用 Alpine](#use)
         *   [1. 使用 root 帳號](#uselogin)
         *   [2. 建立額外帳號](#adduser)
         *   [3. 測試網路](#ipaddr)
@@ -32,8 +33,6 @@ Welcome to the Alpine_Linux wiki!
         *   [5. 安裝 nano](#nano)
         *   [6. 設定固定 ip](#dhcp)
         *   [7. 設定 dns server](#dns)
-
-    *   [使用 Alpine](#use)
 
 *   [參考文件](#references)
 
