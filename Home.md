@@ -10,7 +10,7 @@ Welcome to the Alpine_Linux wiki!
 *   [介紹](#alpine)
     *   [概述](#overview)
 
-*   [方法及步驟](#method)
+*   [方法](#method)
     *   [下載 Alpine](#download)
     *   [安裝 Alpine](#install)
         *   [1. 登入帳號](#login)
@@ -27,7 +27,7 @@ Welcome to the Alpine_Linux wiki!
 
     *   [使用 Alpine](#use)
         *   [1. 使用 root 帳號](#uselogin)
-        *   [2. 建立額外帳號](#adduser)
+        *   [2. 建立使用著帳號](#adduser)
         *   [3. 測試網路](#ipaddr)
         *   [4. 嘗試遠端連線稱](#ssh)
         *   [5. 安裝 nano](#nano)
@@ -38,30 +38,36 @@ Welcome to the Alpine_Linux wiki!
 
 * * *
 
-<h1 id="alpine">介紹</h1>
+<h1 id="alpine">介紹</h1> 
 
-<h2 id="overview">概述</h2>
+<h2 id="overview">概述</h2> 
 
-Alpine Linux 是基於 musl libc 和 busybox 的面向安全的輕量級Linux發行版。
+Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行版。
+
+* 以下將使用虛擬機安裝 Alpine。<br /> <br />
 
 
-<h1 id="method">方法及步驟</h1>
+<h1 id="method">方法</h1> 
 
 <h2 id="download">下載 Alpine</h2>
 
-下載 Alpine，本篇文章將使用虛擬機安裝 Alpine，經過測試 STANDARD、VIRTUAL 兩種 Alpine 都可以安裝在虛擬機，所以這邊以 STANDARD 為例。
+於 “Download” 下載符合安裝硬體設備，此下載 “STANDARD” 的 “x86_64”，如下圖。
 
 * Alpine 官網 : https://alpinelinux.org/downloads/
 
 ![download](https://github.com/xuan103/alpine_install/blob/master/download.png)
 
-<h2 id="install">安裝 Alpine</h2>
+<br />
+
+<h2 id="install">安裝 Alpine</h2> 
 
 <h3 id="login">1. 登入帳號</h3>
 
-* Alpine 開機後，預設的登入帳號為 `root` ，並且沒有密碼。
+* Alpine 開機後，預設的登入帳號為 `root` ，而且沒有密碼。
 
 ![login](https://github.com/xuan103/alpine_install/blob/master/1-1-login.png)
+
+輸入： `root` <br />
 
 <h3 id="setup">2. 安裝系統</h3>
 
@@ -69,32 +75,62 @@ Alpine Linux 是基於 musl libc 和 busybox 的面向安全的輕量級Linux發
 
 ![setup](https://github.com/xuan103/alpine_install/blob/master/1-2-setup.png)
 
+輸入： `setup-alpine` <br />
+
 * 安裝過程使用問答方式，若回答想要反悔，只能透過 `Ctrl + C` 重來。
-* 若問答看到 `[abc]` ，`abc` 則代表預設的答案。
+* 若問答看到 `[abc]` ，`abc` 則代表預設的答案。<br />
 
 <h3 id="keyboard">3. 設定鍵盤</h3>
 
 ![keyboard](https://github.com/xuan103/alpine_install/blob/master/1-3-keyboard.png)
 
+輸入1： `tw` <br />
+
+輸入2： `tw` <br />
+
+* `tw` 表示 `taiwan` 。
+
 <h3 id="localhost">4. 設定電腦名稱</h3>
 
 ![localhost](https://github.com/xuan103/alpine_install/blob/master/1-4-localhost.png)
+
+* 此為範例。
+
+輸入： `test` <br />
 
 <h3 id="network">5. 設定網路卡</h3>
 
 ![network](https://github.com/xuan103/alpine_install/blob/master/1-5-network.png)
 
+* 使用預設 `enter鍵` * 3 <br />
+
 <h3 id="passwd">6. 設定 root 密碼</h3>
 
 ![passwd](https://github.com/xuan103/alpine_install/blob/master/1-6-passwd.png)
+
+* 此為範例。
+
+輸入1： `root` <br />
+
+輸入2： `root` <br />
 
 <h3 id="time">7. 設定時區</h3>
 
 ![time](https://github.com/xuan103/alpine_install/blob/master/1-7-time.png)
 
+* 依據所在地及其首都。
+
+* 開頭字母必須為大寫！ <br />
+
+輸入1： `Asia` <br />
+
+輸入2： `Taipei` <br />
+
 <h3 id="proxy">8. 設定 proxy 與 ntp </h3>
 
 ![proxy](https://github.com/xuan103/alpine_install/blob/master/1-8-proxy.png)
+
+* 使用預設 `enter鍵` * 2 <br />
 
 <h3 id="url">9. 設定 `alpine repository` 與 `ssh server`</h3>
 
@@ -102,45 +138,87 @@ Alpine Linux 是基於 musl libc 和 busybox 的面向安全的輕量級Linux發
 
 ![url](https://github.com/xuan103/alpine_install/blob/master/1-9-url.png)
 
+輸入1： `37` <br />
+
+輸入2： 使用預設 `enter鍵` <br />
+
 <h3 id="disk">10. 安裝 `alpine` 到硬碟中</h3>
 
 ![disk](https://github.com/xuan103/alpine_install/blob/master/1-a-disk.png)
 
-<h3 id="reboot">11. 重新開機</h3>
+* 查看上一行 disk 有哪些？ 選擇要安裝的硬碟。
 
-輸入`reboot`
+* 此為範例。
+
+輸入： `sda` <br />
+
+<h3 id="reboot">11. 重新開機</h3>
 
 ![reboot](https://github.com/xuan103/alpine_install/blob/master/1-b-reboot.png)
-   
+
+* 安裝至硬碟後須重新開機，並退出 iso 。
+
+輸入： `reboot` <br />
+
 <h2 id="use">使用 Alpine</h2>
 
-<h3 id="reboot">11. 重新開機</h3>
-1.使用 root 帳號，並用剛才設定的密碼登入
+<h3 id="reboot">1. 使用 root 帳號</h3>
 
-![reboot](https://github.com/xuan103/alpine_install/blob/master/2-1-use-login.png)
+![uselogin](https://github.com/xuan103/alpine_install/blob/master/2-1-use-login.png)
 
-2.建立額外帳號，主要是讓 alpine 可以透過 ssh 連入。
+* 使用剛才設定的密碼登入。
+
+輸入1： `root` <br />
+
+輸入2： `root` <br />
+
+<h3 id="reboot">2. 建立使用著帳號</h3>
+
+* 主要是讓 alpine 可以透過 ssh 遠端連線。
+
 * 因為安全性問題，root 帳號不宜開啟 ssh。
 
-![reboot](https://github.com/xuan103/alpine_install/blob/master/2-2-adduser.png)
+![adduser](https://github.com/xuan103/alpine_install/blob/master/2-2-adduser.png)
 
-3.測試網路
+* 設定使用著帳號及密碼。
 
-![reboot](https://github.com/xuan103/alpine_install/blob/master/2-3-ipaddr.png)
+* 此為範例。
 
-4.嘗試遠端連線
+輸入1： `adduser zhuang ` <br />
 
-![reboot](https://github.com/xuan103/alpine_install/blob/master/2-4-ssh.png)
+輸入2： `123` <br />
 
-5.安裝 nano
+輸入3： `123` <br />
+
+* `adduser` 為建立使用著命令，`zhuang`為使用著名稱。
+
+<h3 id="ipaddr">3. 測試網路</h3>
+
+![ipaddr](https://github.com/xuan103/alpine_install/blob/master/2-3-ipaddr.png)
+
+輸入： `ip addr` <br />
+
+* `ip addr`為尋找 ip 命令。
+
+* 使用 `ping -c 4 8.8.8.8` 測試網路是否有通。（ `-c 4` 為 ping 四次即停止，`8.8.8.8` 為 google ip。）
+
+<h3 id="ssh">4. 嘗試遠端連線</h3>
+
+![ssh](https://github.com/xuan103/alpine_install/blob/master/2-4-ssh.png)
+
+
+
+<h3 id="ipaddr">3. 測試網路</h3>5.安裝 nano
 
 ![reboot](https://github.com/xuan103/alpine_install/blob/master/2-5-nano.png)
 
-6.設定固定 ip
+
+
+<h3 id="ipaddr">3. 測試網路</h3>6.設定固定 ip
 
 ![reboot](https://github.com/xuan103/alpine_install/blob/master/2-6-dhcp.png)
 
-7.設定 dns server
+<h3 id="ipaddr">3. 測試網路</h3>7.設定 dns server
 
 ![dns](https://github.com/xuan103/alpine_install/blob/master/2-7-dns.png)
 
