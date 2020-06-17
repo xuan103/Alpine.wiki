@@ -206,7 +206,11 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 ![ssh](https://github.com/xuan103/alpine_install/blob/master/2-4-ssh.png)
 
+輸入1： `ssh zhuang@172.16.48.129`
 
+輸入密碼： `123`
+
+* 當第一次遠端連線時會詢問是否要連接 `yes` 後即成功連線， `No` 即取消遠端。
 
 <h3 id="nano">2-5. 安裝 nano</h3>
 
