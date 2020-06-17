@@ -162,7 +162,7 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 <h2 id="use">使用 Alpine</h2>
 
-<h3 id="reboot">1. 使用 root 帳號</h3>
+<h3 id="uselogin">1. 使用 root 帳號</h3>
 
 ![uselogin](https://github.com/xuan103/alpine_install/blob/master/2-1-use-login.png)
 
@@ -172,7 +172,7 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 輸入2： `root` <br />
 
-<h3 id="reboot">2. 建立使用著帳號</h3>
+<h3 id="adduser">2. 建立使用著帳號</h3>
 
 * 主要是讓 alpine 可以透過 ssh 遠端連線。
 
@@ -208,17 +208,20 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 
 
-<h3 id="ipaddr">3. 測試網路</h3>5.安裝 nano
+<h3 id="nano">5. 安裝 nano</h3>
 
-![reboot](https://github.com/xuan103/alpine_install/blob/master/2-5-nano.png)
+![nano](https://github.com/xuan103/alpine_install/blob/master/2-5-nano.png)
 
 
 
-<h3 id="ipaddr">3. 測試網路</h3>6.設定固定 ip
+<h3 id="dhcp">6. 設定固定 ip</h3>
 
-![reboot](https://github.com/xuan103/alpine_install/blob/master/2-6-dhcp.png)
+![dhcp](https://github.com/xuan103/alpine_install/blob/master/2-6-dhcp.png)
 
-<h3 id="ipaddr">3. 測試網路</h3>7.設定 dns server
+
+
+
+<h3 id="dns">7. 設定 dns server</h3>
 
 ![dns](https://github.com/xuan103/alpine_install/blob/master/2-7-dns.png)
 
