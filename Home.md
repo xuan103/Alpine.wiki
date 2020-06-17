@@ -100,23 +100,23 @@ Alpine Linux 是基於 musl libc 和 busybox 的面向安全的輕量級Linux發
 2.建立額外帳號，主要是讓 alpine 可以透過 ssh 連入。
 * 因為安全性問題，root 帳號不宜開啟 ssh。
 
-https://github.com/xuan103/alpine_install/blob/master/03-adduser.png)
+![reboot](https://github.com/xuan103/alpine_install/blob/master/03-adduser.png)
 
 3.測試網路。
 
-https://github.com/xuan103/alpine_install/blob/master/04-ipaddr.png)
+![reboot](https://github.com/xuan103/alpine_install/blob/master/04-ipaddr.png)
 
 4.開啟 ssh。
 
-https://github.com/xuan103/alpine_install/blob/master/05-ssh.png)
+![reboot](https://github.com/xuan103/alpine_install/blob/master/05-ssh.png)
 
 5.安裝 nano。
 
-https://github.com/xuan103/alpine_install/blob/master/06-nano.png)
+![reboot](https://github.com/xuan103/alpine_install/blob/master/06-nano.png)
 
 6.設定固定 ip。
 
-https://github.com/xuan103/alpine_install/blob/master/07-dhcp.png)
+![reboot](https://github.com/xuan103/alpine_install/blob/master/07-dhcp.png)
 
 7.設定 dns server。
 
