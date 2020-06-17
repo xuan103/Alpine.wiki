@@ -212,20 +212,40 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 ![nano](https://github.com/xuan103/alpine_install/blob/master/2-5-nano.png)
 
+輸入1： `apk update` <br />
 
+輸入2： `apk add nano` <br />
+
+* `apk update` 用來取得遠端更新伺服器的套件檔案清單。
+
+* `apk add ` 為 alpine 安裝指令。
 
 <h3 id="dhcp">6. 設定固定 ip</h3>
 
 ![dhcp](https://github.com/xuan103/alpine_install/blob/master/2-6-dhcp.png)
 
+輸入： `nano /etc/network/interfaces`
 
+    auto lo
+    iface lo inet loopback
 
-
+    auto eth0
+    iface eth0 inet static
+        address 192.168.1.100
+        netmask 255.255.255.0
+        gateway 192.168.1.254
+    
 <h3 id="dns">7. 設定 dns server</h3>
 
 ![dns](https://github.com/xuan103/alpine_install/blob/master/2-7-dns.png)
 
+輸入： `nano /etc/resolv.conf`
 
+    nameserver 168.95.1.1
+    nameserver 8.8.8.8
+
+*  `168.95.1.1` 為中華電信 ip 位址。
+*  `8.8.8.8` 為 google ip 位址。
 
 <h2 id="references">參考文件</h2>
 
