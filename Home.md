@@ -200,7 +200,8 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 * `ip addr`為尋找 ip 命令。
 
-* 使用 `ping -c 4 8.8.8.8` 測試網路是否有通。（ `-c 4` 為 ping 四次即停止，`8.8.8.8` 為 google ip。）
+* 使用 `ping -c 4 8.8.8.8` 測試網路是否有通。<br />
+（ `-c 4` 為 ping 四次即停止，`8.8.8.8` 為 google ip。）
 
 <h3 id="ssh">2-4. 嘗試遠端連線</h3>
 
