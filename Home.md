@@ -25,17 +25,13 @@ Welcome to the Alpine_Linux wiki!
         *   [11. 重新開機](#reboot)
 
     *   [安裝 Alpine](#install)
-        *   [1. 登入帳號](#login)
-        *   [2. 安裝系統](#setup)
-        *   [3. 設定鍵盤](#keyboard)
-        *   [4. 設定電腦名稱](#localhost)
-        *   [5. 設定網路卡](#network)
-        *   [6. 設定 root 密碼](#passwd)
-        *   [7. 設定時區](#time)
-        *   [8. 設定 proxy 與 ntp](#proxy)
-        *   [9. 設定 alpine repository 與 ssh server ](#url)
-        *   [10. 安裝 alpine 到硬碟中](#disk)
-        *   [11. 重新開機](#reboot)
+        *   [1. 使用 root 帳號](#uselogin)
+        *   [2. 建立額外帳號](#adduser)
+        *   [3. 測試網路](#ipaddr)
+        *   [4. 嘗試遠端連線稱](#ssh)
+        *   [5. 安裝 nano](#nano)
+        *   [6. 設定固定 ip](#dhcp)
+        *   [7. 設定 dns server](#dns)
 
     *   [使用 Alpine](#use)
 
@@ -133,7 +129,7 @@ Alpine Linux 是基於 musl libc 和 busybox 的面向安全的輕量級Linux發
 
 ![reboot](https://github.com/xuan103/alpine_install/blob/master/2-3-ipaddr.png)
 
-4.開啟 ssh。
+4.嘗試遠端連線
 
 ![reboot](https://github.com/xuan103/alpine_install/blob/master/2-4-ssh.png)
 
