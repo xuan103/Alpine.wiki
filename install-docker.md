@@ -1,5 +1,5 @@
 
-Welcome to the Alpine_Linux install docker wiki!
+Welcome to the wiki!
 
 ![docker](https://github.com/xuan103/alpine_install/blob/master/docker.png)
 
