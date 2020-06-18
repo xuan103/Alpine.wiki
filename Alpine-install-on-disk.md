@@ -1,5 +1,5 @@
 
-Welcome to the Alpine_Linux wiki!
+Welcome to the wiki!
 
 ![logo](https://github.com/xuan103/alpine_install/blob/master/alpine.png)
 
