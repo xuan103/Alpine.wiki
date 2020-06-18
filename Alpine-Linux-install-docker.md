@@ -78,7 +78,7 @@ Docker 軟件包位於 'Community' 存儲庫中，如果 apk 添加因約束無�
 
 輸入： `service docker start` <br />
 
-<h3 id="check">ˋ. 查看版本</h3>
+<h3 id="check">4. 查看版本</h3>
 
 輸入： `docker -v` <br />
 
