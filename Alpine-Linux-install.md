@@ -1,4 +1,3 @@
-# Alpine Linux
 
 Welcome to the Alpine_Linux wiki!
 
