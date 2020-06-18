@@ -14,7 +14,8 @@ Welcome to the Alpine_Linux install docker wiki!
         *   [1. 編輯文件](#Community)
         *   [2. 更新套件並安裝](#update)
         *   [3. 啟動守護程序](#start)
- 
+        *   [4. 查看版本](#check)
+
     *   [運行 docker](#run)
        
 *   [參考文件](#references)
