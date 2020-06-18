@@ -1,4 +1,3 @@
-# Alpine Linux install docker
 
 Welcome to the Alpine_Linux install docker wiki!
 
