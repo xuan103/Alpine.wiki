@@ -31,9 +31,9 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 * 以下範例設備：
 
-    * 操作系統為 Ubuntu 16.04.6,x86 (64 bit)
+    * 操作系統為 Ubuntu 18.04.4,x86 (64 bit)
 
-    * 使用 VMware Workstation做燒錄媒介
+    * 使用 VMware Workstation 做燒錄媒介
 
     * 隨身碟：KODAK USB 2.0 K122 32 GB <br />
 
@@ -65,46 +65,59 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 * 使用 Alpine 預設命令來安裝系統。
 
-![setup](https://github.com/xuan103/alpine_install/blob/master/1-2-setup.png)
+![eth0](https://github.com/xuan103/alpine_install/blob/master/4-2-eth0.png)
 
-輸入： `setup-alpine` <br />
+輸入： `setup-interfaces` <br />
+輸入： `ifup eth0` <br />
 
+* `ifup` 指開啟網路卡。<br />
 * 安裝過程使用問答方式，若回答想要反悔，只能透過 `Ctrl + C` 重來。
 * 若問答看到 `[abc]` ，`abc` 則代表預設的答案。<br />
 
 <h3 id="setup">1-3. 設置安裝套件</h3>
 
-![keyboard](https://github.com/xuan103/alpine_install/blob/master/1-3-keyboard.png)
+![setup-1](https://github.com/xuan103/alpine_install/blob/master/4-3-1-setup.png)
 
-輸入1： `tw` <br />
+![setup-2](https://github.com/xuan103/alpine_install/blob/master/4-3-2-setup.png)
 
-輸入2： `tw` <br />
+輸入1： `setup-apkrepos` <br />
 
-* `tw` 表示 `taiwan` 。
+輸入2： `37` <br />
 
 <h3 id="add">1-4. 安裝必要條件</h3>
 
-![localhost](https://github.com/xuan103/alpine_install/blob/master/1-4-localhost.png)
+![add](https://github.com/xuan103/alpine_install/blob/master/4-4-add.png)
 
-* 此為範例。
-
-輸入： `test` <br />
+輸入： `apk add util-linux parted syslinux` <br />
 
 <h3 id="lsblk">1-5. 檢查 USB 磁碟區</h3>
 
-![network](https://github.com/xuan103/alpine_install/blob/master/1-5-network.png)
+![lsblk](https://github.com/xuan103/alpine_install/blob/master/4-5-lsblk.png)
 
-* 使用預設 `enter鍵` * 3 <br />
+輸入： `lsblk -l` <br />
+
+* 虛擬機隨身碟讀取方式：<br />
+  `virtual machine -> removable devices -> usb name -> connect`
 
 <h3 id="burn">1-6. 燒錄至 USB</h3>
 
-![passwd](https://github.com/xuan103/alpine_install/blob/master/1-6-passwd.png)
+![burn](https://github.com/xuan103/alpine_install/blob/master/4-6-burn.png)
 
-* 此為範例。
+輸入1： `parted /dev/sdx mklabel msdos` <br />
 
-輸入1： `root` <br />
+輸入2： `yes` <br />
 
-輸入2： `root` <br />
+輸入3： `parted /dev/sdb mkpart prumary fat32 0% 100%` <br />
+
+輸入4： `mkfs -t vfat /dev/sdb1` <br />
+
+輸入5： `setup-boottable /media/cdrom/ /dev/sdb1` <br />
+
+* `/dev/sdx` 依據 `lsblk -l` 查看隨身碟為哪個
+
+* 虛擬機隨身碟退出方式：<br />
+  `virtual machine -> removable devices -> usb name -> disconnect`
+
 
 <h2 id="references">參考文件</h2>
 
