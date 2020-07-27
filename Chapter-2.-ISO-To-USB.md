@@ -111,7 +111,7 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 輸入4： `mkfs -t vfat /dev/sdb1` <br />
 
-輸入5： `setup-boottable /media/cdrom/ /dev/sdb1` <br />
+輸入5： `setup-bootable /media/cdrom/ /dev/sdb1` <br />
 
 * `/dev/sdx` 依據 `lsblk -l` 查看隨身碟為哪個
 
