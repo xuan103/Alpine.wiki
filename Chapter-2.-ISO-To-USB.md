@@ -107,7 +107,7 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 輸入2： `yes` <br />
 
-輸入3： `parted /dev/sdb mkpart prumary fat32 0% 100%` <br />
+輸入3： `parted /dev/sdb mkpart primary fat32 0% 100%` <br />
 
 輸入4： `mkfs -t vfat /dev/sdb1` <br />
 
