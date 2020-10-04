@@ -117,9 +117,7 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 ![time](https://github.com/xuan103/alpine_install/blob/master/1-7-time.png)
 
-* 依據所在地及其首都。
-
-* 開頭字母必須為大寫！ <br />
+* 依據所在地及其首都。開頭字母必須為大寫！ 
 
 輸入1： `Asia` <br />
 
@@ -149,7 +147,7 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 輸入2： 使用預設 `enter鍵` <br />
 
-<h3 id="disk">1-a. 安裝 `alpine` 到硬碟中</h3>
+<h3 id="disk">1-a. 安裝 alpine 到硬碟中</h3>
 
 ![disk](https://github.com/xuan103/alpine_install/blob/master/1-a-disk.png)
 
@@ -236,7 +234,7 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 ![dhcp](https://github.com/xuan103/alpine_install/blob/master/2-6-dhcp.png)
 
-輸入： `nano /etc/network/interfaces`
+方法1： `nano /etc/network/interfaces`
 
     auto lo
     iface lo inet loopback
@@ -246,6 +244,21 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
         address 192.168.1.100
         netmask 255.255.255.0
         gateway 192.168.1.254
+    
+方法2： `ifconfig eth0 192.168.1.100`
+    
+    1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+    2: enp1s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 00:07:32:4d:1e:a5 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.100/24 brd 192.168.40.255 scope global enp1s0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::207:32ff:fe4d:1ea5/64 scope link 
+       valid_lft forever preferred_lft forever
     
 <h3 id="dns">2-7. 設定 dns server</h3>
 
