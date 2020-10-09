@@ -226,6 +226,8 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 輸入2： `apk add nano` <br />
 
+* 安裝其他套件： $ `apk add sudo bash procps openjdk8`
+
 * `apk update` 用來取得遠端更新伺服器的套件檔案清單。
 
 * `apk add ` 為 alpine 安裝指令。
