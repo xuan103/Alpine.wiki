@@ -143,9 +143,11 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 ![url-2](https://github.com/xuan103/alpine_install/blob/master/1-9-url-2.png)
 
-輸入1： `51` <br />
+輸入1： `1` <br />
 
 輸入2： 使用預設 `enter鍵` <br />
+
+- 前面 1～8 為 Alpine 官網提供下載點
 
 <h3 id="disk">1-a. 安裝 alpine 到硬碟中</h3>
 
