@@ -116,7 +116,7 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 輸入1： `setup-apkrepos` <br />
 
-輸入2： `37` <br />
+輸入2： `1` <br />
 
 <h3 id="add">1-4. 安裝必要條件</h3>
 
