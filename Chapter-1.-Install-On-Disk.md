@@ -145,6 +145,8 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 輸入1： `1` <br />
 
+(此圖未更新以上方文字為主！)
+
 輸入2： 使用預設 `enter鍵` <br />
 
 - 前面 1～8 為 Alpine 官網提供下載點
