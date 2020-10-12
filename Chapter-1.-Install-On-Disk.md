@@ -157,7 +157,11 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 * 此為範例。
 
-輸入： `sda` <br />
+輸入1： `sda` <br />
+
+輸入2： `sys` <br />
+
+輸入3： `y` <br /> (此問確認安裝？)
 
 <h3 id="reboot">1-b. 重新開機</h3>
 
