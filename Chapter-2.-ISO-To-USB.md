@@ -11,7 +11,13 @@ Welcome to the wiki !
 
 *   [方法](#method)
     *   [下載 Alpine](#download)
-    *   [準備 Alpine](#ready)
+
+*   [準備 Alpine](#ready)
+
+    *   [Windowns](#Windowns)
+        *   [1-1. rufus](#rufus)
+
+    *   [Ubuntu](#Ubuntu)
         *   [1-1. 登入帳號](#root)
         *   [1-2. 設定網路卡](#eth0)
         *   [1-3. 設置安裝套件](#setup)
@@ -51,7 +57,35 @@ Alpine Linux 是基於 musl libc 和  busybox 及 apk 的輕量級 Linux 發行�
 
 <br />
 
-<h2 id="ready">準備 Alpine</h2> 
+<h1 id="ready">準備 Alpine</h2> 
+
+<h2 id="Windowns">Windowns</h3>
+
+<h3 id="rufus">rufus</h3>
+
+- 網頁搜尋 `rufus`
+
+![rufus-1](https://github.com/xuan103/alpine_install/blob/master/rufus-1.png)
+
+- 網頁下滑找到  `Download`
+
+![rufus-2](https://github.com/xuan103/alpine_install/blob/master/rufus-2.png)
+
+-  打開 `rufus` ，插入隨身碟並在 `選擇` 點擊要燒錄 ISO 後下方 `執行` 開始燒錄至隨身碟。
+
+（ `裝置` 右方下拉選擇要燒錄的隨身碟！若電腦上有其他儲存裝置須注意！！）
+
+![rufus-3](https://github.com/xuan103/alpine_install/blob/master/rufus-3.png)
+
+- 提示是否將隨身碟上資料清空。
+
+![rufus-4](https://github.com/xuan103/alpine_install/blob/master/rufus-4.png)
+
+- 完成燒錄。（若要繼續燒錄至其他隨身碟，隨身碟退出後，在 `裝置` 處會自動讀取電腦上可讀取所有儲存裝置！）
+
+![rufus-5](https://github.com/xuan103/alpine_install/blob/master/rufus-5.png)
+
+<h2 id="Ubuntu">Ubuntu</h3>
 
 <h3 id="root">1-1. 登入帳號</h3>
 
